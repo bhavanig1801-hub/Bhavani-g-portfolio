@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "qp_iabbcDurfigD9Ce504"
+uri = "file://artifacts/portfolio/public/projects/project1.png"
+type = "image"
+title = "Fintech dashboard interface"
+
+[[generated]]
+id = "vrNehG094rV0j0s1YEkwH"
+uri = "file://artifacts/portfolio/public/projects/project2.png"
+type = "image"
+title = "Minimalist architecture website"
+
+[[generated]]
+id = "pnq0lzaWDiHF5pDcwLqZf"
+uri = "file://artifacts/portfolio/public/projects/project3.png"
+type = "image"
+title = "Music streaming mobile app"
+
+[[generated]]
+id = "OjCDiC9tlHlUJ5d2vgEI9"
+uri = "file://artifacts/portfolio/public/projects/project4.png"
+type = "image"
+title = "E-commerce fashion store"
