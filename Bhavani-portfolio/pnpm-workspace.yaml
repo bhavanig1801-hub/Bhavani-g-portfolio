@@ -35,6 +35,8 @@ minimumReleaseAgeExclude:
   - stripe-replit-sync
 
 packages:
+  # The workspace root is listed so Netlify can select it with --filter Bhavani-portfolio
+  - .
   - artifacts/*
   - lib/*
   - lib/integrations/*
