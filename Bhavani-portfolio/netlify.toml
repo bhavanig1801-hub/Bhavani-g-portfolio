@@ -1,0 +1,18 @@
+# The portfolio is a static Vite app inside a pnpm workspace.
+# Install runs with pnpm (pinned via "packageManager" in package.json).
+[build]
+  # Uses the pinned pnpm via npx so the build works even where pnpm is not preinstalled
+  command = "npx --yes pnpm@10.34.9 install --frozen-lockfile && npx --yes pnpm@10.34.9 --filter @workspace/portfolio run build"
+  publish = "artifacts/portfolio/dist/public"
+
+[build.environment]
+  NODE_VERSION = "24"
+  # vite.config.ts requires these to be defined, even for production builds
+  PORT = "5173"
+  BASE_PATH = "/"
+
+# Single-page app: let the client-side router handle unknown paths
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
